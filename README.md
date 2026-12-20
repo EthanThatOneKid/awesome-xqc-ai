@@ -43,6 +43,7 @@ This list is unofficial. It isn't affiliated with or endorsed by xQc, Poteto, Th
 - [teovg/xqc-ai-game-studio](https://github.com/teovg/xqc-ai-game-studio) - A Codex skill for game development with a local visual game studio, animation lab, and automatic QA, plus a playbook that covers Poteto's Unreal Engine 5 stream.
 - [koriyoshi2041/let-claude-cook](https://github.com/koriyoshi2041/let-claude-cook) - A bilingual prompt field guide inspired by xQc and Poteto, with 30 prompts for coding, research, and writing.
 - [mattppal/xqc-skills](https://github.com/mattppal/xqc-skills) - Engineering skills that use xQc's live-coding streams to teach Poteto's Poteto Pyramid, software factories, and structural discipline.
+- [cursor/plugins pstack](https://github.com/cursor/plugins/tree/main/pstack) - Poteto's collection of agent skills, including [reframe](https://github.com/cursor/plugins/blob/main/pstack/skills/reframe/SKILL.md) and [sharpen](https://github.com/cursor/plugins/blob/main/pstack/skills/sharpen/SKILL.md). During the live session, after xQc suggested building a translator for his prompts, Poteto said she had DMed him a "cheat code" on X. The prompt shown on stream linked to the [pstack skills](https://github.com/cursor/plugins/tree/main/pstack/skills) and said "use reframe and sharpen skills from this on my prompt" ([screenshot](https://x.com/ligayabeebe/status/2132288527349985628)).
 
 ## What gets included
 
