@@ -1,4 +1,4 @@
-# Awesome xQc AI
+# Awesome xQc AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 A curated list of unofficial fan projects, archives, courses, and agent skills that follow xQc's journey with AI in December 2026. It covers his streams building games with AI agents, his phrases like "swarm it" and "you're fired", and his live sessions with Poteto (Lauren Tan, [@poteto](https://x.com/poteto)) and Thariq ([@trq212](https://x.com/trq212)).
 
